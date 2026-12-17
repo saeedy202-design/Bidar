@@ -1,0 +1,195 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بیدار — مأموریت بارکد و تصویر</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6207abdf2ac77862===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#F6FBF2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between p-gutter-lg gap-gutter-lg">
+
+    <header class="flex items-center justify-between">
+      <div class="flex flex-col">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">مرحله ۲ از ۲ • مأموریت ترکیبی</span>
+        <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">اسکن بارکد یا تطبیق تصویر</h1>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-sm py-gutter-xs rounded-full tabular-nums">۰۰:۳۵</span>
+    </header>
+
+    <!-- کادر دوربین روی دستگاه -->
+    <main class="flex-1 flex flex-col gap-gutter-lg">
+      <div class="relative rounded-xl bg-light-inverse-surface text-light-inverse-on-surface p-gutter-xl min-h-72 flex flex-col items-center justify-center gap-gutter-md border border-light-outline">
+        <div class="w-48 h-48 rounded-lg border-2 border-dashed border-light-inverse-primary flex flex-col items-center justify-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[40px] text-light-inverse-primary" aria-hidden="true">qr_code_scanner</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-on-surface">بارکد خمیردندان یا روشویی را اسکن کنید</span>
+        </div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-on-surface/80">پردازش بینایی ماشین کاملاً روی دستگاه</span>
+      </div>
+
+      <!-- اطلاعات مرجع و تطبیق -->
+      <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/60 flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">بارکد ثبت‌شده: سرویس بهداشتی</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">حداقل شباهت ۸۵٪</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          پس از اسکن موفق، بررسی مجدد بیداری (ضدخواب مجدد) ۵ دقیقه بعد اجرا می‌شود.
+        </p>
+      </section>
+    </main>
+
+    <footer class="flex items-center justify-between gap-gutter-md">
+      <button type="button" class="flex-1 bg-light-primary text-light-on-primary rounded-md py-gutter-md font-label text-label-lg">
+        ثبت و تأیید اسکن
+      </button>
+      <a href="../alarms/AlarmsList.html" class="px-gutter-lg py-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg">
+        بازگشت
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>

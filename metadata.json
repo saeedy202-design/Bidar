@@ -1,0 +1,6 @@
+{
+  "name": "بیدار — زنگ هوشیار و عادت‌ساز",
+  "description": "اپلیکیشن بیدار برای مدیریت زنگ‌های هوشیار با مأموریت‌های بیداری، پایش خواب، عادت‌های روزانه و آمار آفلاین.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

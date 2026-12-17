@@ -1,0 +1,574 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بیدار — صفحه خانه</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6207abdf2ac77862===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#F6FBF2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <!-- ریشه اصلی صفحه -->
+  <div id="app-root" class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24">
+
+    <!-- هدر ثابت بالای صفحه -->
+    <header class="sticky top-0 z-20 bg-light-surface/95 border-b border-light-outline-variant/40 px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-light-primary flex items-center justify-center text-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">wb_twilight</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-tight">بیدار</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">هر صبح، یک شروع تازه</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="open-customize-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="شخصی‌سازی داشبورد" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+        </button>
+
+        <button id="quick-add-alarm-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary hover:bg-light-primary-container rounded-full px-gutter-md py-gutter-sm font-label focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_alarm</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">زنگ جدید</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- محتوای اصلی داشبورد -->
+    <main id="dashboard-cards" class="px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-md">
+
+      <!-- ۱. کارت ساعت بزرگ دیجیتال و تاریخ شمسی/میلادی -->
+      <section data-card-id="clock" class="bg-gradient-to-br from-light-surface-container-lowest via-light-surface-container-lowest to-light-surface-container-low text-light-on-surface rounded-xl p-gutter-xl border border-light-outline-variant/60 shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-variant text-light-on-surface-variant px-gutter-md py-gutter-xs rounded-full">
+              پنج‌شنبه • روز کاری
+            </span>
+          </div>
+          <button id="toggle-seconds-pill" type="button" class="font-label text-label-sm text-light-primary bg-light-surface-container-lowest border border-light-outline-variant/60 px-gutter-sm py-gutter-xs rounded-full hover:bg-light-surface-container-low focus-visible:outline-none">
+            <span data-design-text-token="label-sm">قالب ۲۴ ساعته</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col items-center justify-center py-gutter-sm gap-gutter-xs">
+          <div id="live-clock" dir="ltr" class="font-display text-display-lg text-light-on-surface tabular-nums tracking-tight">
+            ۰۶:۰۸:۱۲
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm text-light-on-surface-variant">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">۲۶ آذر ۱۴۰۵</span>
+            <span aria-hidden="true">•</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant" dir="ltr">17 Dec 2026</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ۲. کارت زنگ بعدی و شمارش معکوس -->
+      <section data-card-id="next-alarm" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface rounded-xl p-gutter-lg border border-light-outline-variant/60 shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">alarm</span>
+            </span>
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">زنگ بعدی</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">بیداری صبحگاهی • روزهای کاری</span>
+            </div>
+          </div>
+
+          <!-- کلید فعال‌سازی زنگ -->
+          <button id="next-alarm-toggle" data-component-id="toggle-standard" data-component-type="toggle" data-component-variant="standard" type="button" role="switch" aria-checked="true" aria-label="فعال بودن زنگ بعدی" class="relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full bg-light-primary p-1 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="toggle-thumb pointer-events-none inline-block h-5 w-5 rounded-full bg-light-on-primary shadow-sm -translate-x-5 transition-transform duration-state-change ease-state-change"></span>
+          </button>
+        </header>
+
+        <div class="flex items-center justify-between gap-gutter-md bg-light-surface-container-low rounded-lg p-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="next-alarm-time" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">۰۶:۳۰</span>
+            <span id="next-alarm-countdown" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">
+              ۲۱ دقیقه و ۴۸ ثانیه دیگر
+            </span>
+          </div>
+          <div class="flex flex-col items-end gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface px-gutter-sm py-gutter-xs rounded-full">
+              مأموریت: ریاضی + بارکد
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+              ضدخواب مجدد فعال
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ۳. خلاصه خواب شب قبل و مأموریت‌های صبح (شبکه ۲ ستونه) -->
+      <div data-card-id="sleep-missions" class="grid grid-cols-2 gap-gutter-md items-stretch">
+        <!-- کارت خواب -->
+        <a href="#sleep" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest hover:bg-light-surface-container-low text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/60 flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">bedtime</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">خواب شب قبل</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">۷:۲۰</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ساعت خواب هدف: ۲۳:۰۰</span>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">کیفیت: مطلوب</span>
+        </a>
+
+        <!-- کارت مأموریت‌های صبح -->
+        <div data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/60 flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span class="material-symbols-outlined text-[20px] text-accent" aria-hidden="true">psychology</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">مأموریت صبح</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">۲ از ۳</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ریاضی، حرکت، تایپ</span>
+          </div>
+          <button id="test-mission-btn" type="button" class="w-full text-center bg-light-surface-container-low hover:bg-light-surface-container text-light-primary rounded-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">آزمایش سریع</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ۴. کارت عادت‌های روزانه -->
+      <section data-card-id="habits" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">task_alt</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">عادت‌های روزانه</h2>
+          </div>
+          <span id="habits-progress" data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-variant text-light-on-surface-variant px-gutter-sm py-gutter-xs rounded-full tabular-nums">
+            ۲ از ۴ انجام شده
+          </span>
+        </header>
+
+        <ul id="habits-list" class="flex flex-col gap-gutter-sm">
+          <li>
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" checked class="habit-checkbox w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant line-through">نوشیدن یک لیوان آب</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">زنجیره ۱۲ روز</span>
+            </label>
+          </li>
+          <li>
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" checked class="habit-checkbox w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant line-through">مرتب کردن تخت</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">زنجیره ۷ روز</span>
+            </label>
+          </li>
+          <li>
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" class="habit-checkbox w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">۱۵ دقیقه ورزش کششی</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">صبحگاهی</span>
+            </label>
+          </li>
+          <li>
+            <label class="flex items-center justify-between gap-gutter-md p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" class="habit-checkbox w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">مطالعه ۱۰ صفحه‌ای</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">پیش از خواب</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ۵. وضعیت زنگ‌های فعال -->
+      <section data-card-id="active-alarms" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">زنگ‌های فعال</h2>
+          <a href="#alarms" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary hover:underline">مشاهده همه</a>
+        </header>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-md py-gutter-sm border-b border-light-outline-variant/40">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">۰۶:۳۰</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">بیداری روز کاری • ریاضی</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="زنگ ۰۶:۳۰" class="alarm-row-toggle relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full bg-light-primary p-0.5 transition-colors duration-state-change">
+              <span class="pointer-events-none inline-block h-5 w-5 rounded-full bg-light-on-primary shadow-sm -translate-x-5 transition-transform duration-state-change"></span>
+            </button>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-md py-gutter-sm">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">۱۷:۳۰</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">باشگاه و تمرین • تکان گوشی</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="زنگ ۱۷:۳۰" class="alarm-row-toggle relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full bg-light-primary p-0.5 transition-colors duration-state-change">
+              <span class="pointer-events-none inline-block h-5 w-5 rounded-full bg-light-on-primary shadow-sm -translate-x-5 transition-transform duration-state-change"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- پنل کشویی شخصی‌سازی داشبورد -->
+    <div id="customize-modal" hidden class="fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center">
+      <div class="w-full max-w-md bg-light-surface-container-lowest rounded-t-xl p-gutter-xl flex flex-col gap-gutter-lg border-t border-light-outline-variant shadow-lg">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">شخصی‌سازی داشبورد</h3>
+          <button id="close-customize-btn" type="button" aria-label="بستن" class="w-8 h-8 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <label class="flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">نمایش ثانیه‌شمار در ساعت</span>
+            <input id="setting-show-seconds" type="checkbox" checked class="w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">قالب ۲۴ ساعته</span>
+            <input id="setting-24h" type="checkbox" checked class="w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">نمایش کارت عادت‌های روزانه</span>
+            <input id="setting-show-habits" type="checkbox" checked class="w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">نمایش کارت زنگ‌های فعال</span>
+            <input id="setting-show-alarms" type="checkbox" checked class="w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+          </label>
+        </div>
+
+        <button id="save-customize-btn" type="button" class="w-full bg-light-primary text-light-on-primary rounded-md py-gutter-md font-label text-label-lg">
+          <span data-design-text-token="label-lg">اعمال تغییرات</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- نوار ناوبری پایین صفحه (۶ تب اصلی) -->
+    <nav aria-label="ناوبری اصلی" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/60 px-gutter-xs py-gutter-sm">
+      <ul class="grid grid-cols-6 items-center text-center">
+        <li>
+          <a href="#home" aria-current="page" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">خانه</span>
+          </a>
+        </li>
+        <li>
+          <a href="#alarms" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">alarm</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">زنگ‌ها</span>
+          </a>
+        </li>
+        <li>
+          <a href="#sleep" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bedtime</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">خواب</span>
+          </a>
+        </li>
+        <li>
+          <a href="#habits" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">عادت‌ها</span>
+          </a>
+        </li>
+        <li>
+          <a href="#stats" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">آمار</span>
+          </a>
+        </li>
+        <li>
+          <a href="#settings" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">تنظیمات</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      function toPersian(num) {
+        return String(num).replace(/\d/g, d => persianDigits[Number(d)]);
+      }
+
+      let showSeconds = true;
+      let is24Hour = true;
+
+      const clockEl = document.getElementById('live-clock');
+      const formatBtn = document.getElementById('toggle-seconds-pill');
+      const showSecInput = document.getElementById('setting-show-seconds');
+      const is24Input = document.getElementById('setting-24h');
+
+      function updateClock() {
+        const now = new Date();
+        let hours = now.getHours();
+        let suffix = '';
+        if (!is24Hour) {
+          suffix = hours >= 12 ? ' ب.ظ' : ' ق.ظ';
+          hours = hours % 12 || 12;
+        }
+        const h = String(hours).padStart(2, '0');
+        const m = String(now.getMinutes()).padStart(2, '0');
+        const s = String(now.getSeconds()).padStart(2, '0');
+        const timeStr = showSeconds ? `${h}:${m}:${s}` : `${h}:${m}`;
+        if (clockEl) {
+          clockEl.textContent = toPersian(timeStr) + suffix;
+        }
+      }
+
+      updateClock();
+      setInterval(updateClock, 1000);
+
+      if (formatBtn) {
+        formatBtn.addEventListener('click', () => {
+          is24Hour = !is24Hour;
+          if (is24Input) is24Input.checked = is24Hour;
+          formatBtn.querySelector('span').textContent = is24Hour ? 'قالب ۲۴ ساعته' : 'قالب ۱۲ ساعته';
+          updateClock();
+        });
+      }
+
+      // تعامل کلیدهای زنگ
+      document.querySelectorAll('[role="switch"]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const checked = btn.getAttribute('aria-checked') === 'true';
+          const next = !checked;
+          btn.setAttribute('aria-checked', String(next));
+          const thumb = btn.querySelector('span');
+          if (next) {
+            btn.classList.remove('bg-light-surface-container-highest');
+            btn.classList.add('bg-light-primary');
+            if (thumb) {
+              thumb.classList.remove('bg-light-on-surface-variant', 'translate-x-0');
+              thumb.classList.add('bg-light-on-primary', '-translate-x-5');
+            }
+          } else {
+            btn.classList.remove('bg-light-primary');
+            btn.classList.add('bg-light-surface-container-highest');
+            if (thumb) {
+              thumb.classList.remove('bg-light-on-primary', '-translate-x-5');
+              thumb.classList.add('bg-light-on-surface-variant', 'translate-x-0');
+            }
+          }
+        });
+      });
+
+      // تعامل عادت‌های روزانه
+      const habitCheckboxes = document.querySelectorAll('.habit-checkbox');
+      const habitsProgress = document.getElementById('habits-progress');
+      function updateHabitsProgress() {
+        let done = 0;
+        habitCheckboxes.forEach(cb => {
+          const labelSpan = cb.parentElement.querySelector('span');
+          if (cb.checked) {
+            done++;
+            if (labelSpan) labelSpan.classList.add('line-through', 'text-light-on-surface-variant');
+          } else {
+            if (labelSpan) labelSpan.classList.remove('line-through', 'text-light-on-surface-variant');
+          }
+        });
+        if (habitsProgress) {
+          habitsProgress.textContent = `${toPersian(done)} از ${toPersian(habitCheckboxes.length)} انجام شده`;
+        }
+      }
+      habitCheckboxes.forEach(cb => cb.addEventListener('change', updateHabitsProgress));
+
+      // مودال شخصی‌سازی داشبورد
+      const modal = document.getElementById('customize-modal');
+      const openBtn = document.getElementById('open-customize-btn');
+      const closeBtn = document.getElementById('close-customize-btn');
+      const saveBtn = document.getElementById('save-customize-btn');
+      const habitsCard = document.querySelector('[data-card-id="habits"]');
+      const alarmsCard = document.querySelector('[data-card-id="active-alarms"]');
+      const showHabitsInput = document.getElementById('setting-show-habits');
+      const showAlarmsInput = document.getElementById('setting-show-alarms');
+
+      if (openBtn && modal) {
+        openBtn.addEventListener('click', () => modal.removeAttribute('hidden'));
+      }
+      if (closeBtn && modal) {
+        closeBtn.addEventListener('click', () => modal.setAttribute('hidden', ''));
+      }
+      if (saveBtn && modal) {
+        saveBtn.addEventListener('click', () => {
+          if (showSecInput) showSeconds = showSecInput.checked;
+          if (is24Input) {
+            is24Hour = is24Input.checked;
+            if (formatBtn) formatBtn.querySelector('span').textContent = is24Hour ? 'قالب ۲۴ ساعته' : 'قالب ۱۲ ساعته';
+          }
+          if (habitsCard && showHabitsInput) {
+            habitsCard.hidden = !showHabitsInput.checked;
+          }
+          if (alarmsCard && showAlarmsInput) {
+            alarmsCard.hidden = !showAlarmsInput.checked;
+          }
+          updateClock();
+          modal.setAttribute('hidden', '');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

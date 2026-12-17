@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بیدار — ایجاد و ویرایش زنگ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6207abdf2ac77862===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#F6FBF2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-10">
+
+    <!-- هدر زمینه‌ای صفحه فرم -->
+    <header class="sticky top-0 z-20 bg-light-surface/95 border-b border-light-outline-variant/40 px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="AlarmsList.html" aria-label="بازگشت به فهرست زنگ‌ها" class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+        </a>
+        <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">تنظیم زنگ جدید</h1>
+      </div>
+
+      <button id="save-alarm-btn" type="button" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+        <span data-design-text-token="label-lg">ذخیره زنگ</span>
+      </button>
+    </header>
+
+    <main class="px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- انتخاب ساعت و دقیقه -->
+      <section class="bg-light-surface-container-lowest rounded-xl p-gutter-xl border border-light-outline-variant/60 shadow-sm flex flex-col items-center gap-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ساعت بیداری را تنظیم کنید</span>
+        <div class="flex items-center justify-center gap-gutter-lg" dir="ltr">
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <button type="button" data-target="hour" data-delta="1" aria-label="افزایش ساعت" class="time-step w-10 h-8 rounded-md bg-light-surface-container text-light-on-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">keyboard_arrow_up</span>
+            </button>
+            <span id="picker-hour" class="font-display text-display-lg text-light-on-surface tabular-nums">۰۶</span>
+            <button type="button" data-target="hour" data-delta="-1" aria-label="کاهش ساعت" class="time-step w-10 h-8 rounded-md bg-light-surface-container text-light-on-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">keyboard_arrow_down</span>
+            </button>
+          </div>
+          <span class="font-display text-display-lg text-light-primary">:</span>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <button type="button" data-target="minute" data-delta="5" aria-label="افزایش دقیقه" class="time-step w-10 h-8 rounded-md bg-light-surface-container text-light-on-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">keyboard_arrow_up</span>
+            </button>
+            <span id="picker-minute" class="font-display text-display-lg text-light-on-surface tabular-nums">۳۰</span>
+            <button type="button" data-target="minute" data-delta="-5" aria-label="کاهش دقیقه" class="time-step w-10 h-8 rounded-md bg-light-surface-container text-light-on-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">keyboard_arrow_down</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- عنوان و نوع زنگ -->
+      <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="alarm-title" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">عنوان زنگ</label>
+          <input id="alarm-title" type="text" value="بیداری روز کاری" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">روزهای تکرار</span>
+          <div class="grid grid-cols-7 gap-gutter-xs text-center">
+            <button type="button" aria-pressed="true" class="day-pill py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">ش</button>
+            <button type="button" aria-pressed="true" class="day-pill py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">ی</button>
+            <button type="button" aria-pressed="true" class="day-pill py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">د</button>
+            <button type="button" aria-pressed="true" class="day-pill py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">س</button>
+            <button type="button" aria-pressed="true" class="day-pill py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">چ</button>
+            <button type="button" aria-pressed="false" class="day-pill py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">پ</button>
+            <button type="button" aria-pressed="false" class="day-pill py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">ج</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- انتخاب مأموریت بیداری -->
+      <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">موتور مأموریت بیداری</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">مأموریت ترکیبی فعال</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" class="mission-opt flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-primary bg-light-surface-container-low text-light-primary text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">ریاضی (۳ سؤال)</span>
+          </button>
+          <button type="button" class="mission-opt flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">qr_code_scanner</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">اسکن بارکد</span>
+          </button>
+          <button type="button" class="mission-opt flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions_walk</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">قدم زدن</span>
+          </button>
+          <button type="button" class="mission-opt flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-right">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fitness_center</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">ورزش (اسکات)</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- صدا، اسنوز و سیستم ضدخواب مجدد -->
+      <section class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">صدای زنگ</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">باران ملایم جنگل • افزایش تدریجی</span>
+          </div>
+          <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">volume_up</span>
+        </div>
+
+        <label class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/40">
+          <div class="flex flex-col">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">سیستم ضدخواب مجدد</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">بررسی مجدد هوشیاری پس از ۵ دقیقه</span>
+          </div>
+          <input type="checkbox" checked class="w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+        </label>
+
+        <label class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/40">
+          <div class="flex flex-col">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">حالت بدون اسنوز</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">حذف دکمه تعویق برای بیداری قطعی</span>
+          </div>
+          <input type="checkbox" checked class="w-5 h-5 rounded text-light-primary border-light-outline focus:ring-light-primary">
+        </label>
+      </section>
+
+      <div id="save-toast" hidden class="bg-light-primary text-light-on-primary rounded-lg p-gutter-md text-center font-label text-label-lg">
+        زنگ با موفقیت در حافظه دستگاه ذخیره شد
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      const toPersian = n => String(n).padStart(2, '0').replace(/\d/g, d => persianDigits[Number(d)]);
+      let hour = 6;
+      let minute = 30;
+      const hourEl = document.getElementById('picker-hour');
+      const minEl = document.getElementById('picker-minute');
+
+      document.querySelectorAll('.time-step').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-target');
+          const delta = Number(btn.getAttribute('data-delta'));
+          if (target === 'hour') {
+            hour = (hour + delta + 24) % 24;
+            hourEl.textContent = toPersian(hour);
+          } else {
+            minute = (minute + delta + 60) % 60;
+            minEl.textContent = toPersian(minute);
+          }
+        });
+      });
+
+      document.querySelectorAll('.day-pill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          const active = pill.getAttribute('aria-pressed') === 'true';
+          pill.setAttribute('aria-pressed', String(!active));
+          if (!active) {
+            pill.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant');
+            pill.classList.add('bg-light-primary', 'text-light-on-primary');
+          } else {
+            pill.classList.remove('bg-light-primary', 'text-light-on-primary');
+            pill.classList.add('bg-light-surface-container', 'text-light-on-surface-variant');
+          }
+        });
+      });
+
+      const saveBtn = document.getElementById('save-alarm-btn');
+      const toast = document.getElementById('save-toast');
+      if (saveBtn && toast) {
+        saveBtn.addEventListener('click', () => {
+          toast.removeAttribute('hidden');
+          setTimeout(() => toast.setAttribute('hidden', ''), 2500);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
